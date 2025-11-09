@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="800"
+   height="900"
+   viewBox="0 0 600 900"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="LAB 3.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.94555556"
+     inkscape:cx="400.29377"
+     inkscape:cy="450"
+     inkscape:window-width="1920"
+     inkscape:window-height="1111"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" />
+  <title
+     id="title1">Generic Target-style Logo</title>
+  <desc
+     id="desc1">Generic bullseye mark + wordmark — editable in Inkscape. Not affiliated with Target Corporation.</desc>
+  <defs
+     id="defs1">
+    <style
+       type="text/css"
+       id="style1"><![CDATA[
+      .red { fill: #e41b17; }
+      .white { fill: #ffffff; }
+      .word { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; fill: #e41b17; }
+      .meta { font-family: Arial, sans-serif; font-size: 12px; fill: #333333; opacity: 0.6; }
+    ]]></style>
+  </defs>
+  <!-- Grouped logo for easy scaling/moving -->
+  <g
+     id="target-logo"
+     transform="translate(0,60)">
+    <!-- Bullseye (concentric circles) -->
+    <g
+       id="bullseye"
+       transform="translate(0,0)">
+      <circle
+         cx="300"
+         cy="300"
+         r="260"
+         class="red"
+         id="circle1" />
+      <circle
+         cx="300"
+         cy="300"
+         r="180"
+         class="white"
+         id="circle2" />
+      <circle
+         cx="300"
+         cy="300"
+         r="100"
+         class="red"
+         id="circle3" />
+    </g>
+    <!-- Wordmark (editable text) -->
+    <text
+       x="300"
+       y="650"
+       text-anchor="middle"
+       font-size="72"
+       class="word"
+       id="text3">TARGET</text>
+  </g>
+  <metadata
+     id="metadata3">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Generic Target-style Logo</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

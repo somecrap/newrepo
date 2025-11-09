@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg 
+   width="5in" 
+   height="7in" 
+   viewBox="0 0 500 700" 
+   version="1.1" 
+   xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <style type="text/css">
+      <![CDATA[
+        /* --- FONT HINT ---
+           Install elegant fonts on your computer like:
+           - Script: 'Great Vibes', 'Alex Brush', 'Dancing Script'
+           - Serif: 'Cinzel', 'Playfair Display', 'Sorts Mill Goudy'
+           Then, use the Inkscape Text Tool (T) to change the fonts below.
+        */
+        .serif-text {
+          font-family: 'Times New Roman', serif;
+          font-size: 16px;
+          fill: #444444;
+          text-anchor: middle;
+        }
+        .script-text {
+          font-family: 'Brush Script MT', cursive;
+          font-size: 48px;
+          fill: #222222;
+          text-anchor: middle;
+        }
+        .accent-color {
+          stroke: #c0a060; /* A soft gold color */
+        }
+      ]]>
+    </style>
+  </defs>
+
+  <rect 
+     id="card-background"
+     width="500" 
+     height="700" 
+     x="0" 
+     y="0" 
+     fill="#fdfdfd" />
+
+  <rect
+     id="inner-border"
+     width="460"
+     height="660"
+     x="20"
+     y="20"
+     fill="none"
+     class="accent-color"
+     stroke-width="2" />
+
+  <g 
+     id="decorative-flourishes" 
+     fill="none" 
+     class="accent-color"
+     stroke-width="1.5">
+     
+    <path 
+       id="flourish-top"
+       d="M 150 80 Q 250 50, 350 80" />
+       
+    <path 
+       id="flourish-separator"
+       d="M 210 370 Q 250 350, 290 370" />
+  </g>
+
+  <g id="text-content-group">
+  
+    <text 
+       id="invite-header-1"
+       class="serif-text"
+       x="250" 
+       y="120">
+      TOGETHER WITH THEIR FAMILIES
+    </text>
+    
+    <text 
+       id="bride-name"
+       class="script-text"
+       x="250" 
+       y="190">
+      Jane Doe
+    </text>
+    
+    <text 
+       id="conjunction"
+       class="serif-text"
+       style="font-size: 24px;"
+       x="250" 
+       y="235">
+      &
+    </text>
+    
+    <text 
+       id="groom-name"
+       class="script-text"
+       x="250" 
+       y="300">
+      John Smith
+    </text>
+    
+    <text 
+       id="invite-header-2"
+       class="serif-text"
+       x="250" 
+       y="410">
+      REQUEST THE PLEASURE OF YOUR COMPANY
+    </text>
+    <text 
+       id="invite-header-3"
+       class="serif-text"
+       x="250" 
+       y="435">
+      AT THEIR WEDDING CELEBRATION
+    </text>
+
+    <text 
+       id="date"
+       class="serif-text"
+       style="font-weight:bold; font-size: 18px;"
+       x="250" 
+       y="490">
+      SATURDAY, 21ST OF JUNE
+    </text>
+    <text 
+       id="time"
+       class="serif-text"
+       x="250" 
+       y="515">
+      AT FOUR O'CLOCK IN THE AFTERNOON
+    </text>
+
+    <g id="venue-block" class="serif-text" style="font-style: italic;">
+      <text 
+         id="venue-name"
+         x="250" 
+         y="560">
+        The Grand Oak Estate
+      </text>
+      <text 
+         id="venue-address"
+         x="250" 
+         y="585">
+        123 Vineyard Lane, Napa, California
+      </text>
+    </g>
+
+    <text 
+       id="footer-text"
+       class="serif-text"
+       x="250" 
+       y="630">
+      RECEPTION TO FOLLOW
+    </text>
+    
+  </g>
+</svg>
